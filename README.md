@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Lucas!
 
 🚀 Programming student and technology enthusiast  
-🐍 Currently learning **Python and CSS** 
-🎯 Goal: master **Java, JavaScript and PHP**
+🐍 Currently learning **HTML, CSS and JavaScript** 
+🎯 Goal: master **Java and PHP**
 
 ---
 
@@ -18,10 +18,10 @@
 - 🐍 Python
 - 🌐 HTML
 - 🎨 CSS
+- 🟨JavaScript
 
 ### 🎯 Next Goals
-- ☕ Java  
-- 🟨 JavaScript  
+- ☕ Java   
 - 🐘 PHP  
   
 
